@@ -1879,6 +1879,7 @@ namespace GroupDocs.Conversion.Examples.CSharp
 
             // GetDefaultLoadOptionsForSourceDocument.Run();
             // LoadPasswordProtectedDocument.Run();
+            // LoadPasswordProtectedDocumentWhenNeeded.Run();
 
             #region External resources
 
@@ -2025,6 +2026,8 @@ namespace GroupDocs.Conversion.Examples.CSharp
             // ConvertKmzToGeoJson.Run();
 
             // ConvertEachEmailAttachmentToDifferentFormat.Run();
+            // ConvertEmailWithAttachmentsToOnePdf.Run();
+            // ConvertToDocLang.Run();
             // ConvertOstDocumentMessagesToDifferentFormats.Run();
 
             // ConvertCsvToJson.Run();

@@ -26,6 +26,8 @@
     <Compile Include="$(MSBuildThisFileDirectory)AdvancedUsage\Converting\Common\GetDefaultConvertOptionsForDesiredTargetFormat.cs" />
     <Compile Include="$(MSBuildThisFileDirectory)AdvancedUsage\Converting\Common\ConvertSpecificPages.cs" />
     <Compile Include="$(MSBuildThisFileDirectory)AdvancedUsage\Converting\ConvertEachEmailAttachmentToDifferentFormat.cs" />
+    <Compile Include="$(MSBuildThisFileDirectory)AdvancedUsage\Converting\ConvertEmailWithAttachmentsToOnePdf.cs" />
+    <Compile Include="$(MSBuildThisFileDirectory)AdvancedUsage\Converting\ConvertToDocLang.cs" />
     <Compile Include="$(MSBuildThisFileDirectory)AdvancedUsage\Converting\ConvertOstDocumentMessagesToDifferentFormats.cs" />
     <Compile Include="$(MSBuildThisFileDirectory)AdvancedUsage\Converting\ConvertToHtmlWithAdvancedOptions.cs" />
     <Compile Include="$(MSBuildThisFileDirectory)AdvancedUsage\Converting\ConvertFromRarToPdfAndCompress.cs" />
@@ -80,6 +82,7 @@
     <Compile Include="$(MSBuildThisFileDirectory)AdvancedUsage\Loading\LoadOptionsByDocumentType\Xml\ConvertXmlAsDataSourceToSpreadsheet.cs" />
     <Compile Include="$(MSBuildThisFileDirectory)AdvancedUsage\Loading\LoadPasswordProtectedDocumentFluent.cs" />
     <Compile Include="$(MSBuildThisFileDirectory)AdvancedUsage\Loading\LoadPasswordProtectedDocument.cs" />
+    <Compile Include="$(MSBuildThisFileDirectory)AdvancedUsage\Loading\LoadPasswordProtectedDocumentWhenNeeded.cs" />
     <Compile Include="$(MSBuildThisFileDirectory)AdvancedUsage\Logging\Logging.cs" />
     <Compile Include="$(MSBuildThisFileDirectory)AdvancedUsage\Saving\SaveToStream.cs" />
     <Compile Include="$(MSBuildThisFileDirectory)BasicUsage\ConvertFromCompression\ExtractFromCompression.cs" />
