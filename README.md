@@ -3,6 +3,9 @@
 
 [GroupDocs.Conversion for .NET](https://products.groupdocs.com/conversion/net) is a powerful on-premise library used for documents conversion with flexible options for the resulting document. Convert DOC to PDF, PDF to DOC, XLS to DOC, PDF to XLS, PPT to PDF and many other popular document formats with just a few lines of code.
 
+> **Use it from AI agents.** [GroupDocs.Conversion MCP Server](https://products.groupdocs.com/conversion/mcp/)
+> exposes this library to Claude, Cursor and GitHub Copilot as local tools: `dnx GroupDocs.Conversion.Mcp --yes`.
+
 <p align="center">
 
   <a title="Download complete GroupDocs.Conversion for .NET source code" href="https://github.com/groupdocs-conversion/GroupDocs.Conversion-for-.NET/archive/master.zip">
